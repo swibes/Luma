@@ -4,6 +4,10 @@ A lightweight, customizable media downloader for Windows ♡
 
 Made by [swibes](https://linktr.ee/swibes)
 
+## Download Luma 2.1.4
+
+Download the [latest Windows release](https://github.com/swibes/Luma/releases/tag/v2.1.4). For a new portable installation, use **Luma-2.1.4-Windows.zip** and follow the attached **INSTALL.md**. The separate **lyra-1.0.0.zip** is included in the portable package and available as its own asset. The attached **Luma-2.1.4-Lyra-1.0.0-Source.zip** contains the complete application source; GitHub's automatically generated source archive contains only this small release repository.
+
 ## Features
 
 - Download video and audio from supported sites
