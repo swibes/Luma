@@ -155,8 +155,7 @@ To completely disconnect your account:
 1. Remove Luma's access from your Google Account's **Linked apps** page.
 2. Close Luma.
 3. Press `Windows + R`.
-4. Enter:
-   `%LOCALAPPDATA%\Luma`
+4. Open Luma's profile folder: `%LOCALAPPDATA%\Luma` for the standalone EXE, or `LumaData\Profile\Luma` beside `Luma.exe` for the portable package.
 5. Delete only:
    `youtube_token.json`
 
@@ -166,9 +165,7 @@ Do not delete `settings.json` unless you also want to reset your Luma settings.
 
 ### Privacy
 
-Your Google OAuth token is stored locally on your computer in:
-
-`%LOCALAPPDATA%\Luma`
+Your Google OAuth token is stored locally on your computer in `%LOCALAPPDATA%\Luma` for the standalone EXE, or `LumaData\Profile\Luma` beside the portable `Luma.exe`.
 
 Your Google login is **not stored inside Luma.exe** and connecting your account does not modify the Luma executable.
 
