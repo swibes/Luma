@@ -1,6 +1,29 @@
 {
-  "version": "2.1.4",
-  "download_url": "https://github.com/swibes/Luma/releases/download/v2.1.4/Luma.exe",
-  "sha256": "397af824605446d4008ed5ba6198aa59b7227643f1541757000af362afd02e6e",
-  "notes": "Luma 2.1.4 with Simple Mode, redesigned desktop settings and optional Lyra 1.0.0. Download the separate Lyra package to update the extension."
+  "schema": 2,
+  "product": "luma",
+  "channel": "stable",
+  "version": "3.0.1",
+  "notes": "Luma 3.0.1: the new Obsidian look, a per-user installer, signed updates, Lyra 1.1 and Luma for After Effects 1.1 (After Effects 2022 to 2027). Fixes Check for updates. Your settings, library and AI models are kept.",
+  "expires": "2027-06-07T06:11:05Z",
+  "artifacts": {
+    "installer": {
+      "url": "https://github.com/swibes/Luma/releases/download/v3.0.1/Luma-Setup-3.0.1.exe",
+      "size": 34379145,
+      "sha256": "85b1b3a92c99ca4a345e78101ec279f845a1d9a8f29ae897d8ece80d9e25dca4"
+    },
+    "portable": {
+      "url": "https://github.com/swibes/Luma/releases/download/v3.0.1/Luma-3.0.1-portable.zip",
+      "size": 40774380,
+      "sha256": "1bdd649643e0c34acda80a146eea82fa0558f2c2124f83f59dda2093232b2c77"
+    },
+    "onefile": {
+      "url": "https://github.com/swibes/Luma/releases/download/v3.0.1/Luma.exe",
+      "size": 40891269,
+      "sha256": "0b49e3e1c9178b0f8c61be6b9be1d3c412f3612e942f0c37f66918d1f49173da"
+    }
+  },
+  "download_url": "https://github.com/swibes/Luma/releases/download/v3.0.1/Luma.exe",
+  "sha256": "0b49e3e1c9178b0f8c61be6b9be1d3c412f3612e942f0c37f66918d1f49173da",
+  "key_id": "luma-819551b611ea",
+  "signature": "ccEq7tF91CqEtqX13h+w7tCTBVolG3h08wJ0n4neokWZNVYDTpyClEGK4ayTvNg71WK7cMywtByWtbf0zyqCBg=="
 }
