@@ -4,19 +4,32 @@ A lightweight, customizable media downloader for Windows ♡
 
 Made by [swibes](https://linktr.ee/swibes)
 
-## Download Luma 2.1.4
+## Download Luma 3.0.0
 
-Download the [latest Windows release](https://github.com/swibes/Luma/releases/tag/v2.1.4). For a new portable installation, use **Luma-2.1.4-Windows.zip** and follow the attached **INSTALL.md**. The separate **lyra-1.0.0.zip** is included in the portable package and available as its own asset. The attached **Luma-2.1.4-Lyra-1.0.0-Source.zip** contains the complete application source; GitHub's automatically generated source archive contains only this small release repository.
+Download **Luma-Setup-3.0.0.exe** from the [latest release](https://github.com/swibes/Luma/releases/latest) and run it. It installs for your Windows account only and needs no administrator rights. Prefer no installation? Use **Luma-3.0.0-portable.zip** and extract it to a writable folder.
+
+Already using Luma 2.1.4 or older? Luma's updater moves you to 3.0 and keeps your settings, themes, downloads, library and AI models.
+
+Every release lists SHA-256 checksums in **SHA256SUMS.txt**. The attached **Luma-3.0.0-Source.zip** is the source of that build; GitHub's automatic source archive contains only this small release repository.
+
+Requires Windows 10 or 11, 64-bit.
 
 ## Features
 
 - Download video and audio from supported sites
 - YouTube, TikTok, Instagram, X/Twitter, SoundCloud, and more
-- MP3, WAV, OGG, and Opus audio
-- Custom themes
-- Download history
+- MP3, WAV, FLAC, M4A, OGG, and Opus audio
+- Built-in video tools: trim, convert and edit
+- Themes, including the new Obsidian look
+- Download history and library
 - YouTube Library support
-- Automatic updates
+- Lyra Audio Lab (optional): stem separation, mixing and cleanup
+- Luma for After Effects (optional): download straight into an After Effects 2025 project
+- Signed automatic updates
+
+## Licence
+
+Luma is free for personal and commercial use under the [Luma Freeware Licence](https://github.com/swibes/Luma/releases/latest) (`LICENSE.txt` in every release). The source is published for transparency; Luma is not open-source software.
 
 ## Discord Rich Presence
 
@@ -155,7 +168,7 @@ To completely disconnect your account:
 1. Remove Luma's access from your Google Account's **Linked apps** page.
 2. Close Luma.
 3. Press `Windows + R`.
-4. Open Luma's profile folder: `%LOCALAPPDATA%\Luma` for the standalone EXE, or `LumaData\Profile\Luma` beside `Luma.exe` for the portable package.
+4. Open Luma's profile folder: `%LOCALAPPDATA%\Luma` for the installed or single-file Luma, or `LumaData\Profile\Luma` beside `Luma.exe` for the portable package.
 5. Delete only:
    `youtube_token.json`
 
@@ -165,7 +178,7 @@ Do not delete `settings.json` unless you also want to reset your Luma settings.
 
 ### Privacy
 
-Your Google OAuth token is stored locally on your computer in `%LOCALAPPDATA%\Luma` for the standalone EXE, or `LumaData\Profile\Luma` beside the portable `Luma.exe`.
+Your Google OAuth token is stored locally on your computer in `%LOCALAPPDATA%\Luma` for the installed or single-file Luma, or `LumaData\Profile\Luma` beside the portable `Luma.exe`.
 
 Your Google login is **not stored inside Luma.exe** and connecting your account does not modify the Luma executable.
 
