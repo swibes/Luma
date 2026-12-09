@@ -4,13 +4,13 @@ A lightweight, customizable media downloader for Windows ♡
 
 Made by [swibes](https://linktr.ee/swibes)
 
-## Download Luma 3.0.0
+## Download Luma 3.0.1
 
-Download **Luma-Setup-3.0.0.exe** from the [latest release](https://github.com/swibes/Luma/releases/latest) and run it. It installs for your Windows account only and needs no administrator rights. Prefer no installation? Use **Luma-3.0.0-portable.zip** and extract it to a writable folder.
+Download **Luma-Setup-3.0.1.exe** from the [latest release](https://github.com/swibes/Luma/releases/latest) and run it. It installs for your Windows account only and needs no administrator rights. Prefer no installation? Use **Luma-3.0.1-portable.zip** and extract it to a writable folder.
 
 Already using Luma 2.1.4 or older? Luma's updater moves you to 3.0 and keeps your settings, themes, downloads, library and AI models.
 
-Every release lists SHA-256 checksums in **SHA256SUMS.txt**. The attached **Luma-3.0.0-Source.zip** is the source of that build; GitHub's automatic source archive contains only this small release repository.
+Every release lists SHA-256 checksums in **SHA256SUMS.txt**. The attached **Luma-3.0.1-Source.zip** is the source of that build; GitHub's automatic source archive contains only this small release repository.
 
 Requires Windows 10 or 11, 64-bit.
 
@@ -24,7 +24,7 @@ Requires Windows 10 or 11, 64-bit.
 - Download history and library
 - YouTube Library support
 - Lyra Audio Lab (optional): stem separation, mixing and cleanup
-- Luma for After Effects (optional): download straight into an After Effects 2025 project
+- Luma for After Effects (optional): download straight into an After Effects 2022 to 2027 project (tested in 2025)
 - Signed automatic updates
 
 ## Licence
